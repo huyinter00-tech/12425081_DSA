@@ -1,0 +1,15 @@
+D:\Buoi05_SapXep\Buoi05_SapXep\Buoi05_SapXep\bin\Debug\net10.0\Buoi05_SapXep.exe
+D:\Buoi05_SapXep\Buoi05_SapXep\Buoi05_SapXep\bin\Debug\net10.0\Buoi05_SapXep.deps.json
+D:\Buoi05_SapXep\Buoi05_SapXep\Buoi05_SapXep\bin\Debug\net10.0\Buoi05_SapXep.runtimeconfig.json
+D:\Buoi05_SapXep\Buoi05_SapXep\Buoi05_SapXep\bin\Debug\net10.0\Buoi05_SapXep.dll
+D:\Buoi05_SapXep\Buoi05_SapXep\Buoi05_SapXep\bin\Debug\net10.0\Buoi05_SapXep.pdb
+D:\Buoi05_SapXep\Buoi05_SapXep\Buoi05_SapXep\obj\Debug\net10.0\Buoi05_SapXep.GeneratedMSBuildEditorConfig.editorconfig
+D:\Buoi05_SapXep\Buoi05_SapXep\Buoi05_SapXep\obj\Debug\net10.0\Buoi05_SapXep.AssemblyInfoInputs.cache
+D:\Buoi05_SapXep\Buoi05_SapXep\Buoi05_SapXep\obj\Debug\net10.0\Buoi05_SapXep.AssemblyInfo.cs
+D:\Buoi05_SapXep\Buoi05_SapXep\Buoi05_SapXep\obj\Debug\net10.0\Buoi05_SapXep.csproj.CoreCompileInputs.cache
+D:\Buoi05_SapXep\Buoi05_SapXep\Buoi05_SapXep\obj\Debug\net10.0\Buoi05_SapXep.dll
+D:\Buoi05_SapXep\Buoi05_SapXep\Buoi05_SapXep\obj\Debug\net10.0\refint\Buoi05_SapXep.dll
+D:\Buoi05_SapXep\Buoi05_SapXep\Buoi05_SapXep\obj\Debug\net10.0\Buoi05_SapXep.pdb
+D:\Buoi05_SapXep\Buoi05_SapXep\Buoi05_SapXep\obj\Debug\net10.0\Buoi05_SapXep.genruntimeconfig.cache
+D:\Buoi05_SapXep\Buoi05_SapXep\Buoi05_SapXep\obj\Debug\net10.0\ref\Buoi05_SapXep.dll
+D:\Buoi05_SapXep\Buoi05_SapXep\Buoi05_SapXep\obj\Debug\net10.0\Buoi05_S.D7ABFB86.Up2Date

@@ -1,0 +1,15 @@
+D:\Buoi04_Cay\Buoi04_Cay\Buoi04_Cay\obj\Debug\net10.0\Buoi04_Cay.GeneratedMSBuildEditorConfig.editorconfig
+D:\Buoi04_Cay\Buoi04_Cay\Buoi04_Cay\obj\Debug\net10.0\Buoi04_Cay.AssemblyInfoInputs.cache
+D:\Buoi04_Cay\Buoi04_Cay\Buoi04_Cay\obj\Debug\net10.0\Buoi04_Cay.AssemblyInfo.cs
+D:\Buoi04_Cay\Buoi04_Cay\Buoi04_Cay\obj\Debug\net10.0\Buoi04_Cay.csproj.CoreCompileInputs.cache
+D:\Buoi04_Cay\Buoi04_Cay\Buoi04_Cay\bin\Debug\net10.0\Buoi04_Cay.exe
+D:\Buoi04_Cay\Buoi04_Cay\Buoi04_Cay\bin\Debug\net10.0\Buoi04_Cay.deps.json
+D:\Buoi04_Cay\Buoi04_Cay\Buoi04_Cay\bin\Debug\net10.0\Buoi04_Cay.runtimeconfig.json
+D:\Buoi04_Cay\Buoi04_Cay\Buoi04_Cay\bin\Debug\net10.0\Buoi04_Cay.dll
+D:\Buoi04_Cay\Buoi04_Cay\Buoi04_Cay\bin\Debug\net10.0\Buoi04_Cay.pdb
+D:\Buoi04_Cay\Buoi04_Cay\Buoi04_Cay\obj\Debug\net10.0\Buoi04_Cay.dll
+D:\Buoi04_Cay\Buoi04_Cay\Buoi04_Cay\obj\Debug\net10.0\refint\Buoi04_Cay.dll
+D:\Buoi04_Cay\Buoi04_Cay\Buoi04_Cay\obj\Debug\net10.0\Buoi04_Cay.pdb
+D:\Buoi04_Cay\Buoi04_Cay\Buoi04_Cay\obj\Debug\net10.0\Buoi04_Cay.genruntimeconfig.cache
+D:\Buoi04_Cay\Buoi04_Cay\Buoi04_Cay\obj\Debug\net10.0\ref\Buoi04_Cay.dll
+D:\Buoi04_Cay\Buoi04_Cay\Buoi04_Cay\obj\Debug\net10.0\Buoi04_Cay.csproj.Up2Date
