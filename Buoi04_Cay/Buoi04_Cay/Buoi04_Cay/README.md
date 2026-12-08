@@ -1,8 +1,8 @@
 
  # Buoi04_Cay
 
-- Họ tên: Nguyễn Xuân Đạt
-- MSV: 12425011
+- Họ tên: Đỗ Thế Gia Huy
+- MSV: 12425081
 - Lớp: 124251
 
 ## Bài đã làm
